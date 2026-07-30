@@ -19,7 +19,7 @@ This project demonstrates **real-time monitoring of an AWS EC2 Ubuntu server** u
 
 ## Architecture
 
-![Architecture](docs/architecture.png)
+![Architecture](docs/architecture.jpeg)
 
 **Monitoring Flow:**
 
